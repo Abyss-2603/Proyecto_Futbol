@@ -1,0 +1,7 @@
+{
+  "name": "proyecto-futbol",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
