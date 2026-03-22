@@ -1,0 +1,59 @@
+<ion-content>
+  <div class="register-wrapper">
+    <div class="left-panel">
+      <div class="overlay"></div>
+      <div class="content-left">
+        <h1 class="main-title">Únete a BetBuddy</h1>
+        <p class="description">
+          Predice resultados, desafía a tus amigos y únete a la comunidad global de apasionados por el deporte.
+        </p>
+        <div class="stats-badges">
+          <div class="badge">
+            <ion-icon name="trending-up-outline"></ion-icon>
+            <span>CUOTAS EN VIVO</span>
+          </div>
+          <div class="badge">
+            <ion-icon name="people-outline"></ion-icon>
+            <span>50K+ USUARIOS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="form-container">
+        <h2 class="form-title">Crear Tu Cuenta</h2>
+        <p class="form-subtitle">Introduce tus datos para unirte a la comunidad y empezar a ganar.</p>
+
+        <div class="input-group">
+          <ion-label>Nombre de usuario</ion-label>
+          <ion-item lines="none" class="custom-item">
+            <ion-input type="text" [(ngModel)]="username" placeholder="Elige un nombre único"></ion-input>
+          </ion-item>
+        </div>
+
+        <div class="input-group ion-margin-top">
+          <ion-label>Correo electrónico</ion-label>
+          <ion-item lines="none" class="custom-item">
+            <ion-input type="email" [(ngModel)]="email" placeholder="tu@email.com"></ion-input>
+          </ion-item>
+        </div>
+
+        <div class="input-group ion-margin-top">
+          <ion-label>Contraseña</ion-label>
+          <ion-item lines="none" class="custom-item">
+            <ion-input type="password" [(ngModel)]="password" placeholder="Crea una contraseña segura"></ion-input>
+          </ion-item>
+        </div>
+
+        <ion-button expand="block" (click)="onRegister()" class="btn-register">
+          Crear Cuenta
+        </ion-button>
+
+        <div class="footer-text ion-text-center ion-margin-top">
+          <span class="yatienes">¿Ya tienes cuenta? <a routerLink="/login" class="login-link">Inicia sesión</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</ion-content>

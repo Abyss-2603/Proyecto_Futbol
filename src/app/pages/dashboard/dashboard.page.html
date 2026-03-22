@@ -1,0 +1,67 @@
+<ion-content class="ion-padding">
+  <header class="dash-header">
+    <div class="header-info">
+      <h1>Panel de Partidos</h1>
+      <p>EN TIEMPO REAL • <span class="time">04:31:46</span></p>
+    </div>
+  </header>
+
+  <div class="filter-section">
+    <div class="search-bar">
+      <ion-icon name="search-outline"></ion-icon>
+      <input type="text" placeholder="Buscar equipos o ligas...">
+    </div>
+
+    <div class="status-filters">
+      <button class="filter-btn active">Todos</button>
+      <button class="filter-btn">Próximos</button>
+      <button class="filter-btn">En Vivo</button>
+      <button class="filter-btn">Finalizados</button>
+    </div>
+  </div>
+
+  <div class="section-title">
+    <h2>Panel de Partidos <span class="jornada-tag">JORNADA 21/38</span></h2>
+    <p>Participa en las porras activas de esta jornada</p>
+  </div>
+
+  <div class="match-grid">
+    <div class="match-card" *ngFor="let match of matches">
+      <div class="card-top">
+        <span class="category">MATCHDAY</span>
+        <span class="status-tag" [class.final]="match.status === 'FINAL'">{{match.status}}</span>
+      </div>
+
+      <div class="match-main">
+        <div class="team">
+          <img [src]="'assets/escudos/' + match.homeLogo" [alt]="match.homeName">
+          <h3>{{ match.homeName }}</h3>
+        </div>
+
+        <div class="score-area">
+          <div class="score">{{ match.homeScore }} - {{ match.awayScore }}</div>
+          <div class="date">{{ match.date }}</div>
+        </div>
+
+        <div class="team">
+          <img [src]="'assets/escudos/' + match.awayLogo" [alt]="match.awayName">
+          <h3>{{ match.awayName }}</h3>
+        </div>
+      </div>
+      <div class="last-goal-info">
+        <div class="goal-label">
+          <ion-icon name="football"></ion-icon> ÚLTIMO GOL
+        </div>
+        <div class="player">
+          <img src="assets/avatar-player.png" [alt]="match.lastScorer">
+          <span>{{match.lastScorer}}</span>
+          <span class="minute">{{match.lastGoalMin}}'</span>
+        </div>
+      </div>
+
+      <button class="details-btn" (click)="goToDetails(match.id)">
+        Ver Detalles
+      </button>
+    </div>
+  </div>
+</ion-content>

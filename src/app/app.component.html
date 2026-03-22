@@ -1,3 +1,41 @@
 <ion-app>
-  <ion-router-outlet></ion-router-outlet>
+  <div [class.main-wrapper]="showMenu" [class.full-screen]="!showMenu">
+
+    <aside class="sidebar" *ngIf="showMenu">
+      <div class="sidebar-header">
+        <div class="logo-box">
+          <ion-icon name="football"></ion-icon>
+        </div>
+        <div class="brand">
+          <h2>BetBuddy</h2>
+          <span>GANA CON PASIÓN</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a routerLink="/dashboard" routerLinkActive="active" class="nav-item">
+          <ion-icon name="grid-outline"></ion-icon>
+          <span>Panel</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-info-card">
+          <div class="avatar-bg">
+            <ion-icon name="person-outline" color="primary"></ion-icon>
+          </div>
+          <span class="username">abyss_03</span>
+        </div>
+        <button class="logout-btn" (click)="onLogout()">
+          <ion-icon name="log-out-outline"></ion-icon>
+          <span>Cerrar Sesión</span>
+        </button>
+      </div>
+    </aside>
+
+    <main [class.content-area]="showMenu" [class.auth-area]="!showMenu">
+      <ion-router-outlet></ion-router-outlet>
+    </main>
+
+  </div>
 </ion-app>

@@ -1,0 +1,133 @@
+ion-content {
+    --background: #f8f9fa;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #0d1b2a;
+
+    ion-icon {
+        font-size: 24px;
+    }
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 24px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    background: #ffffff;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.icon-circle {
+    background: #eef4ff;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px auto 20px;
+
+    ion-icon {
+        font-size: 30px;
+        color: #2374e1;
+    }
+}
+
+.welcome-title {
+    font-weight: 800;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+    color: #1a1a1a;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    ion-label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 700;
+        color: #333;
+        font-size: 0.85rem;
+        text-align: left;
+    }
+}
+
+.custom-item {
+    --background: #f4f7f9;
+    --border-radius: 12px;
+    --padding-start: 15px;
+    --color: #1a1a1a;
+    border: 1px solid #e9ecef;
+    margin-bottom: 5px;
+
+    ion-input {
+        --color: #1a1a1a !important;
+        font-size: 0.95rem;
+        --placeholder-color: #abb5be;
+        --placeholder-opacity: 1;
+        height: 45px;
+    }
+
+    .input-icon {
+        color: #abb5be;
+        font-size: 20px;
+    }
+}
+
+.btn-login {
+    --border-radius: 12px;
+    --box-shadow: none;
+    height: 54px;
+    font-weight: 700;
+    margin-top: 30px;
+    --background: #2374e1;
+    text-transform: none;
+    font-size: 1rem;
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+
+    .forgot-link {
+        font-size: 0.8rem;
+        color: #2374e1;
+        font-weight: 700;
+        text-decoration: none;
+    }
+}
+
+.footer-text {
+    font-size: 0.9rem;
+    color: #888;
+
+    .create-account {
+        color: #2374e1;
+        font-weight: 700;
+        text-decoration: none;
+    }
+}

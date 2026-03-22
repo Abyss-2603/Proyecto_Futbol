@@ -1,0 +1,49 @@
+<ion-content class="ion-padding">
+  <div class="header-logo ion-padding-start">
+    <ion-icon name="cube" color="primary"></ion-icon>
+    <span class="brand-name">BetBuddy</span>
+  </div>
+
+  <div class="login-container">
+    <ion-card class="login-card">
+      <div class="card-header-content ion-text-center">
+        <div class="icon-circle">
+          <ion-icon name="trending-up-outline"></ion-icon>
+        </div>
+        <h1 class="welcome-title">Bienvenido de nuevo</h1>
+        <p class="subtitle">Predice. Gana. Conecta.</p>
+
+        <p *ngIf="showErrorMessage" class="error-text">Error al iniciar sesión</p>
+      </div>
+
+      <ion-card-content>
+        <div class="input-group">
+          <ion-label>Correo electrónico</ion-label>
+          <ion-item lines="none" class="custom-item">
+            <ion-input type="email" [(ngModel)]="email" placeholder="nombre@ejemplo.com"></ion-input>
+            <ion-icon name="mail-outline" slot="end" class="input-icon"></ion-icon>
+          </ion-item>
+        </div>
+
+        <div class="input-group ion-margin-top">
+          <div class="label-row">
+            <ion-label>Contraseña</ion-label>
+            <a class="forgot-link">¿Olvidaste la contraseña?</a>
+          </div>
+          <ion-item lines="none" class="custom-item">
+            <ion-input type="password" [(ngModel)]="password" placeholder="••••••••"></ion-input>
+            <ion-icon name="eye-outline" slot="end" class="input-icon"></ion-icon>
+          </ion-item>
+        </div>
+
+        <ion-button expand="block" (click)="onLogin()" class="btn-login">
+          Iniciar Sesión
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <div class="footer-text ion-text-center">
+      <span>¿Eres nuevo? <a routerLink="/register" class="create-account">Crea una cuenta</a></span>
+    </div>
+  </div>
+</ion-content>
